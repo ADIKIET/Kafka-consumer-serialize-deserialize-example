@@ -1,0 +1,19 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: Kafka-consumer-example
+#  kafka:
+#    consumer:
+#      bootstrap-servers: localhost:9092
+#      topic: customer-topic
+#      group-id: consumer-group-id-2
+#      key-deserializer: org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+#      value-deserializer: org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+#      properties:
+#        "spring.deserializer.key.delegate.class": org.apache.kafka.common.serialization.StringDeserializer
+#        "spring.deserializer.value.delegate.class": org.springframework.kafka.support.serializer.JacksonJsonDeserializer
+#        "spring.json.trusted.packages": com.example.kafkaconsumerexample.dto
+#        "spring.json.value.default.type": com.example.kafkaconsumerexample.dto.Customer
+#        "spring.json.use.type.headers": false
